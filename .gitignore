@@ -1,0 +1,12 @@
+# Build
+build/
+cmake-build-*/
+*.o
+*.a
+*.so
+
+# Node
+node_modules/
+dist/
+.env
+.DS_Store
